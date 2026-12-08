@@ -132,7 +132,7 @@ Reference values at τ = 3, averaged over the 25 cells:
 | Listwise (raw) | 57.8 | 0.269 | 0.668 | 1.902 |
 | AnyJev-L0 | 60.4 | 0.176 | 0.568 | 1.389 |
 | Runoff | 57.6 | 0.165 | 0.601 | 1.600 |
-| IJev + prune (text init) | **61.7** | **0.110** | **0.530** | **1.339** |
+| IJev  | **61.7** | **0.110** | **0.530** | **1.339** |
 
 ## Hardware and runtime
 
