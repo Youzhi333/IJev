@@ -16,7 +16,7 @@ the paper, and aggregated results for all 25 model–benchmark cells.
 - **Zero flip rate by construction.** Listwise and AnyJev-L0 change their top-1
   answer under an input shuffle on 8–60% and 6–40% of items respectively; IJev
   is 0.0 in every cell.
-- **Accuracy with invariance.** At readout temperature τ = 3, IJev with text
+- **Accuracy with invariance.**  IJev with text
   initialization and iterative pruning attains the highest average accuracy for
   every model and the best mean ECE/Brier, beating AnyJev-L0 on accuracy in
   18/25 cells and raw Listwise in 23/25.
